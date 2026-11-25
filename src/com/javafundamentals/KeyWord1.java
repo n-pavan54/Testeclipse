@@ -1,4 +1,3 @@
-
 package com.javafundamentals;
 
 public class KeyWord1 {
@@ -69,7 +68,6 @@ public class KeyWord1 {
         d2.Branch_Code = 102;
         d2.Is_Active = true;
 
-        // Customer 3
 //        Account_number = 1234567891L;
         d3.Holder_Name = "Raj";
         d3.Mobile_Number = 8897937068L;
