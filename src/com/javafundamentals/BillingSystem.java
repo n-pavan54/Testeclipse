@@ -19,11 +19,7 @@ public class BillingSystem {
 		int  roundedBill=(int) finalbill;
 		int gradCode=t.grade;
 		
-		System.out.println(finalbill+" \n"+roundedBill+"\n"+gradCode);
-		
-		
-		
-
+		System.out.println(finalbill+" \n"+roundedBill+"\n"+gradCode);			
 	}
 
 }
