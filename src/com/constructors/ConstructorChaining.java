@@ -48,7 +48,7 @@ public class ConstructorChaining {
 		System.out.println("Employee Salary is:" + Salary);
 		System.out.println("Employee Company's Name:" + CompanyName);
 		System.out.println("Employee's Location :" + Location);
-		System.out.println("-----------------------------------------------------------");
+		System.out.println("----------------------------------------");
 		
 	}
 
