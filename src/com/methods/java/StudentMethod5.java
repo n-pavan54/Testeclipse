@@ -18,9 +18,11 @@ public class StudentMethod5 {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		StudentMethod5 s1 = new StudentMethod5();
+		
 		s1.displayName("Pavan");
 		int total = s1.calculateTotal(99, 99, 99);
 		double average = s1.calculateAverage(total);
+		
 		System.out.println("the total marks are:" + total);
 		System.out.println("the avg marks are:" + average);
 
