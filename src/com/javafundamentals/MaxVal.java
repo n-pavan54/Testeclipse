@@ -14,7 +14,9 @@ public class MaxVal {
 		// TODO Auto-generated method stub
 		MaxVal m = new MaxVal();
 
-		System.out.println(m.compare(25, 15, 10));
+		boolean b = m.compare(2, 15, 10);
+
+		System.out.println(b);
 
 	}
 
