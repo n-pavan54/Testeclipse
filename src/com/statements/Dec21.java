@@ -1,4 +1,4 @@
-package com.logicalstatements;
+package com.statements;
 
 import java.util.Scanner;
 
