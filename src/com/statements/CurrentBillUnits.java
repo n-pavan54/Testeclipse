@@ -9,7 +9,7 @@ public class CurrentBillUnits {
 		System.out.println("enter units consumed:");
 		int units = sc.nextInt();
 		double totalBill = 0;
-		
+	
 		if (units > 0 && units <= 50) {
 			totalBill = units * 0.5;
 		}else {
