@@ -10,7 +10,7 @@ public class NestedLeapYear {
 		int year=sc.nextInt();
 		if(year%400==0) {
 			System.out.println("Leap Year");
-		}
+		} 
 		else if(year%4==0) {
 				if(year%100!=0) {
 					System.out.println("Leap Year");
