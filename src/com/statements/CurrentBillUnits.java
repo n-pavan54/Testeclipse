@@ -3,7 +3,7 @@ package com.statements;
 import java.util.Scanner;
 
 public class CurrentBillUnits {
-	
+
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("enter units consumed:");
