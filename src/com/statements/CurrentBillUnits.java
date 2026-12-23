@@ -10,6 +10,8 @@ public class CurrentBillUnits {
 		int units = sc.nextInt();
 		double totalBill = 0;
 	
+		
+		
 		if (units > 0 && units <= 50) {
 			totalBill = units * 0.5;
 		}else {
