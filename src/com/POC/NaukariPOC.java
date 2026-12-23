@@ -115,6 +115,7 @@ public class NaukariPOC {
 		} else {
 			System.out.println("Please register!! User not found");
 		}
+		sc.close();
 
 	}
 
